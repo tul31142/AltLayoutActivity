@@ -13,8 +13,8 @@
 
     <string name="Michelle_name">Michelle Townsend</string>
     <string name="Michelle_email">mt@ourcompany.com</string>
-    <string name="Michelle_department">mt@ourcompany.com</string>
-    <string name="Michelle_supervisor">mt@ourcompany.com</string>
-    <string name="Michelle_extension">mt@ourcompany.com</string>
+    <string name="Michelle_department">Sales</string>
+    <string name="Michelle_supervisor">Jane Doe</string>
+    <string name="Michelle_extension">2355</string>
 
 </resources>

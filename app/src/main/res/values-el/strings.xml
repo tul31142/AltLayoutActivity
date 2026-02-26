@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FancyScreen</string>
+    <string name="form_name">Ονομα</string>
+    <string name="form_emailLabel">E-mail</string>
+    <string name="form_email">διεύθυνση ηλεκτρονικού ταχυδρομείοu</string>
+    <string name="form_extensionLabel">επέκταση</string>
+    <string name="form_extension">επέκταση</string>
+    <string name="form_departmentLabel">τμήμα</string>
+    <string name="form_department">όνομα τμήματος</string>
+    <string name="form_supervisorLabel">επόπτη</string>
+    <string name="form_supervisor">όνομα επόπτη</string>
+    <string name="form_directReportsLabel">άμεσες αναφορές</string>
+
+    <string name="Michelle_name">Μισέλ Τάουνσεντ</string>
+    <string name="Michelle_email">mt@ourcompany.com</string>
+    <string name="Michelle_department">Εμπορικός</string>
+    <string name="Michelle_supervisor">Τζέιν Ντόε</string>
+    <string name="Michelle_extension">2355</string>
+
+</resources>
